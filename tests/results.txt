@@ -1,0 +1,20 @@
+PASS CPU-1 FCFS: waits=[0,4,6], avg=3.33, turnaround=6.67, utilization=100.00%, timeline=P1:0-5 P2:5-8 P3:8-10
+PASS CPU-1 SJF: waits=[0,6,3], avg=3.00, turnaround=6.33, utilization=100.00%, timeline=P1:0-5 P3:5-7 P2:7-10
+PASS CPU-1 RR: waits=[5,5,2], avg=4.00, turnaround=7.33, utilization=100.00%, timeline=P1:0-2 P2:2-4 P3:4-6 P1:6-8 P2:8-9 P1:9-10
+PASS CPU-2 FCFS: waits=[0,4,3], avg=2.33, turnaround=4.67, utilization=77.78%, timeline=Idle:0-2 P1:2-6 P2:6-7 P3:7-9
+PASS CPU-2 SJF: waits=[1,0,3], avg=1.33, turnaround=3.67, utilization=77.78%, timeline=Idle:0-2 P2:2-3 P1:3-7 P3:7-9
+PASS CPU-2 RR: waits=[3,2,1], avg=2.00, turnaround=4.33, utilization=77.78%, timeline=Idle:0-2 P1:2-4 P2:4-5 P3:5-7 P1:7-9
+PASS SYNC-1 No Lock: final counter=1, registers=1,1, trace=0,0,0,0,1,1
+PASS SYNC-2 Mutex: blocked attempt=true, final counter=2, registers=1,2, trace=0,0,1,1,1,2
+PASS SYNC-3 No Lock but sequential: final counter=2
+PASS PAGE-1 FIFO frames=3: faults=5, hits=1, trace=FFFHFF
+PASS PAGE-1 LRU frames=3: faults=4, hits=2, trace=FFFHFH
+PASS PAGE-2A FIFO frames=3: faults=9, hits=3, trace=FFFFFFFHHFFH
+PASS PAGE-2A LRU frames=3: faults=10, hits=2, trace=FFFFFFFHHFFF
+PASS PAGE-2B FIFO frames=4: faults=10, hits=2, trace=FFFFHHFFFFFF
+PASS PAGE-2B LRU frames=4: faults=8, hits=4, trace=FFFFHHFHHFFF
+PASS AGENT-1 reads CPU state and reports all three real results
+PASS AGENT-2 changes CPU algorithm and quantum
+PASS AGENT-3 invokes synchronization simulation
+PASS AGENT-4 calculates Belady example and can load it
+ALL PASS
