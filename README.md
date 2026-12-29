@@ -1,8 +1,8 @@
-# OS Intelligence Lab｜作業系統智慧實驗室
+﻿# OS Intelligence Lab｜作業系統智慧實驗室
 
-**GitHub Pages 網址（待啟用及確認）：** [https://ccname0000.github.io/OS-Simulator-Project/](https://ccname0000.github.io/OS-Simulator-Project/)
+**GitHub Pages 網址：** [https://ccname0000.github.io/OS-Simulator-Project/](https://ccname0000.github.io/OS-Simulator-Project/)
 
-**GitHub Repository（預定）：** [ccname0000/OS-Simulator-Project](https://github.com/ccname0000/OS-Simulator-Project)
+**GitHub Repository：** [ccname0000/OS-Simulator-Project](https://github.com/ccname0000/OS-Simulator-Project)
 
 ## 1. 專題介紹
 
@@ -316,3 +316,4 @@ python -m http.server 8000
 開啟 http://localhost:8000/ 即可操作。
 
 本專題使用純靜態頁面，可部署至 GitHub Pages 的 main 分支根目錄。
+
